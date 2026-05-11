@@ -31,6 +31,6 @@ String transformerChaine(String texte) {
   return resultat;
 }
 void main() {
-  print(transformerChaine("AbC123!"));
+  print(transformerChaine("AhC123!"));
 
 }

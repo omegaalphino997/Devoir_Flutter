@@ -31,14 +31,53 @@ class HomePage extends StatelessWidget {
       ),
 
       // 🧱 BODY
-      body: Center(
+      body: /*Center(
         child: Text(
           "Bienvenue",
+          
           style: TextStyle(
             fontSize: 30,
             color: Colors.blue,
             fontWeight: FontWeight.bold,
+          ),*/
+
+          /*
+          RichText(
+            text: TextSpan(
+              style: TextStyle(fontSize: 16, color: colors.black),
+              children:[
+                TextSpan(text: 'Prix:'),
+                TextSpan(  
+                Text :'99 £',
+                style : TextStyle(
+                  fontWeight: FontWeight.bold,
+                  color: Colors
+                ),
+                ),
+                TextSpan(text: 'promo'),
+              ],
+            ),
           ),
+
+          */
+          /* Selectable text et rich
+          'Copiez ce texte: flutter'
+          */
+          Row (
+            children: [
+              Expanded (
+                flex :2,
+                child: Container ( Colors.blue, height:50,
+                 child : Center (child: Text ('2/3',style: TextStyle(Color:
+                 Colors.white))),
+                ),
+                Expanded(
+                  flex: 1,
+                  child: Container(Color:Colors.orange)
+                )
+              )
+            ]
+            
         ),
       ),
 

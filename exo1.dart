@@ -18,11 +18,6 @@ int nombreLePlusFrequent(List<int> liste) {
   return resultat;
 }
 void main() {
-  print(nombreLePlusFrequent([1, 2, 2, 3, 3, 3])); // 3
+  print(nombreLePlusFrequent([1, 2, 5, 3, 6, 3])); // 3
 
-  //print(transformerChaine("AbC123!"));
-  // aBc321!
-
-  //print(plusGrandeDifference([1, 5, 2, 10]));
-  // 8
 }
